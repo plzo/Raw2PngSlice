@@ -1,0 +1,4 @@
+# Build dependencies only. End users run the bundled EXE without Python.
+numpy==2.2.6
+Pillow==12.1.0
+PyInstaller==6.18.0
